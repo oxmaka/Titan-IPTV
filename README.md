@@ -56,6 +56,40 @@ Touchez la vidéo ou appuyez sur **OK** pour afficher les commandes et passer en
 
 Le relais prend en charge les chaînes MPEG-TS et les flux HLS simples avec segments TS non protégés. Il ne convertit pas les codecs. En cas de problème, essayez une version HD en H.264 avec son AAC. Certains flux utilisent un format ou des paramètres d’accès que le récepteur ne prend pas en charge. Consultez les [formats compatibles avec Google Cast](https://developers.google.com/cast/docs/media).
 
+## Personnaliser Titan IPTV
+
+Ouvrez **Sources → Réglages** pour choisir un thème, régler la lecture automatique ou organiser les catégories. Vous pouvez renommer, déplacer et masquer les groupes séparément dans Direct, Films et Séries. La commande **Organiser** est aussi disponible au-dessus des affiches. Pour dicter un titre, ouvrez **Rechercher → Recherche vocale** sur un appareil disposant d’un service de reconnaissance vocale.
+
+## Reprendre un film ou une série
+
+- **Continuer à regarder** affiche jusqu’à 18 titres avec leur progression. Sélectionnez une série pour reprendre l’épisode en cours. Les ajouts des sept derniers jours portent le badge **Nouveau** quand la date est fournie.
+- En fin d’épisode, le suivant démarre après dix secondes. Choisissez **Annuler** ou **Lire maintenant**. Vous pouvez désactiver l’enchaînement dans les réglages. Il utilise l’ordre des épisodes Xtream, ou les numéros S01E01 des titres M3U d’un même groupe.
+- Un appui long sur un film ou un épisode permet de le marquer vu ou non vu.
+- Les fiches peuvent lancer une bande-annonce YouTube intégrée sans son si la source fournit son identifiant et que la vidéo autorise l’intégration. Désactivez les aperçus dans les réglages si vous le souhaitez. Le bouton **Bande-annonce** reste disponible.
+- Les notes identifiées comme IMDb ou TMDB sont indiquées avec leur origine. Une étoile seule indique une note du fournisseur. Pour compléter les notes IMDb, vous pouvez enregistrer une clé personnelle [OMDb](https://www.omdbapi.com/) sur l’appareil. Cette option envoie à OMDb le titre et, si elle est disponible, l’année de sortie.
+
+## Chaînes et guide TV
+
+Dans **Direct → Guide**, importez un fichier XMLTV ou chargez le guide du fournisseur Xtream. Le guide affiche les programmes en cours et à venir sur 24 heures pour les chaînes dont les identifiants correspondent. Avancez par heure et choisissez une émission pour ouvrir sa fiche ou lancer la chaîne en direct.
+
+Pendant une diffusion Google Cast, utilisez les commandes précédente et suivante pour changer de chaîne en gardant la TV sélectionnée. Le lecteur propose aussi un **Diagnostic de lecture** dans son menu. Il affiche la connexion, le lecteur actif et les incidents récents sans révéler les liens des flux.
+
+## Synchroniser le téléphone et la TV
+
+Installez la même playlist sur les deux appareils et connectez-les au même réseau local de confiance. Ouvrez **Sources → Réglages → Synchroniser téléphone et TV** sur les deux.
+
+1. Sur la TV, sélectionnez **Afficher un code**.
+2. Sur le téléphone, choisissez **Saisir un code** et recopiez l’adresse avec son port ainsi que les 16 chiffres affichés sur la TV. Le code est valable deux minutes.
+3. Lancez la synchronisation. Les deux appareils échangent les favoris, l’historique, les contenus vus et les dernières positions pour les mêmes identifiants de contenu. Les accès IPTV restent sur chaque appareil.
+
+Cette opération est ponctuelle. Relancez-la lorsque vous souhaitez reprendre sur l’autre appareil. Elle nécessite des adresses IPv4 privées et un réseau qui permet aux appareils de communiquer.
+
+## Sauvegarde chiffrée
+
+Dans **Sources → Réglages → Sauvegarde chiffrée**, choisissez un emplacement puis un mot de passe de dix caractères minimum. Le fichier contient les catalogues, les adresses de connexion, les favoris, la progression et les réglages de lecture et d’affichage. Conservez le mot de passe à part. Il ne peut pas être récupéré.
+
+Pour restaurer, choisissez le fichier dans le même menu. Les listes correspondantes et les réglages sauvegardés seront remplacés. Les autres playlists seront conservées. La clé OMDb et le guide XMLTV doivent être ajoutés séparément. Pour les fichiers M3U locaux, l’accès au fichier d’origine peut devoir être accordé de nouveau sur le nouvel appareil.
+
 ## Bibliothèques
 
 [AndroidX Media3](https://github.com/androidx/media), [OkHttp](https://github.com/square/okhttp), [Google Cast](https://developers.google.com/cast) et [LibVLC](https://www.videolan.org/vlc/libvlc.html).
