@@ -17,9 +17,15 @@ Le code télécharge la dernière version pour processeurs ARM 32 et 64 bits, no
 
 Ouvrez le fichier APK sur votre appareil Android et sélectionnez **Installer**.
 
-Pour mettre à jour Titan IPTV, téléchargez la dernière version et installez-la en conservant l’application existante.
+## Mettre à jour Titan IPTV
+
+Pour passer de la version 0.12 ou d’une version antérieure à la 0.13, installez l’APK avec Downloader ou le lien ci-dessus, sans désinstaller Titan IPTV. Vous conserverez vos playlists et vos réglages.
+
+Dès la version 0.13, Titan IPTV vérifie au démarrage si une nouvelle version stable est disponible, en arrière-plan. Choisissez **Mettre à jour** ou **Plus tard**. Android demande confirmation avant l’installation. Vous pouvez aussi lancer la vérification dans **Sources → Vérifier les mises à jour**.
 
 ## Actualiser les playlists
+
+Chaque playlist est actualisée en arrière-plan trois jours après sa dernière mise à jour réussie, y compris si vous l’avez lancée manuellement. Android peut différer l’opération si l’appareil est hors ligne ou en veille. En cas d’échec du téléchargement, Titan IPTV garde la liste précédente et prévoit un nouvel essai six heures plus tard.
 
 Au lancement, Titan IPTV ouvre la bibliothèque enregistrée sur votre appareil. **Après une mise à jour depuis la version 0.11 ou une version antérieure, appuyez une première fois sur Actualiser** pour enregistrer les catalogues Xtream complets.
 
@@ -31,6 +37,15 @@ Au lancement, Titan IPTV ouvre la bibliothèque enregistrée sur votre appareil.
 
 Touchez la vidéo ou appuyez sur **OK** pour afficher les commandes et passer en plein écran. **Retour** réduit la vidéo dans une fenêtre pour parcourir le catalogue sans interrompre la lecture.
 
+## Diffuser depuis un smartphone avec Google Cast
+
+1. Connectez le smartphone Android équipé des services Google Play et le récepteur Google Cast au même réseau Wi-Fi.
+2. Sur le téléphone, lancez une chaîne, un film ou un épisode. Touchez la vidéo pour afficher les commandes, puis l’icône **Cast** en haut du lecteur.
+3. Choisissez votre appareil et confirmez avec **Diffuser**. Sélectionnez uniquement un appareil de confiance. Il reçoit le lien de lecture, qui peut contenir vos identifiants IPTV.
+4. Utilisez les commandes du téléphone pour piloter la lecture. Touchez **Reprendre sur le téléphone** pour quitter la diffusion.
+
+Certains flux utilisent un format ou des paramètres d’accès que le récepteur ne prend pas en charge. Consultez les [formats compatibles avec Google Cast](https://developers.google.com/cast/docs/media).
+
 ## Bibliothèques
 
-[AndroidX Media3](https://github.com/androidx/media), [OkHttp](https://github.com/square/okhttp) et [LibVLC](https://www.videolan.org/vlc/libvlc.html).
+[AndroidX Media3](https://github.com/androidx/media), [OkHttp](https://github.com/square/okhttp), [Google Cast](https://developers.google.com/cast) et [LibVLC](https://www.videolan.org/vlc/libvlc.html).
