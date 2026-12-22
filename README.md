@@ -19,9 +19,17 @@ Ouvrez le fichier APK sur votre appareil Android et sélectionnez **Installer**.
 
 ## Mettre à jour Titan IPTV
 
-Pour passer de la version 0.12 ou d’une version antérieure à la 0.13, installez l’APK avec Downloader ou le lien ci-dessus, sans désinstaller Titan IPTV. Vous conserverez vos playlists et vos réglages.
+Installez la mise à jour sur l’application existante pour conserver vos playlists, vos favoris et vos positions de lecture. **Ne désinstallez pas Titan IPTV et n’effacez pas ses données**. Si vous avez la version 0.12 ou une version antérieure, utilisez Downloader ou le lien ci-dessus.
 
 Dès la version 0.13, Titan IPTV vérifie au démarrage si une nouvelle version stable est disponible, en arrière-plan. Choisissez **Mettre à jour** ou **Plus tard**. Android demande confirmation avant l’installation. Vous pouvez aussi lancer la vérification dans **Sources → Vérifier les mises à jour**.
+
+## Conserver ses playlists entre les versions
+
+À partir de la version 0.14, Titan IPTV conserve aussi une copie chiffrée de l’adresse de chaque playlist sur l’appareil, séparément du catalogue. Les listes déjà enregistrées sont prises en compte dès leur première ouverture. La mise à jour de l’application ne modifie pas la date de la prochaine actualisation.
+
+Si un catalogue manque ou devient illisible, Titan IPTV planifie sa restauration. **Restaurer maintenant** permet de relancer uniquement les listes concernées sans ressaisir vos accès. Le fournisseur ou le fichier d’origine doit encore être accessible.
+
+Retirer une playlist supprime sa copie de restauration. Désinstaller l’application ou effacer ses données supprime toutes les copies locales.
 
 ## Actualiser les playlists
 
