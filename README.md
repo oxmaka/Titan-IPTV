@@ -19,6 +19,14 @@ Ouvrez le fichier APK sur votre appareil Android et sélectionnez **Installer**.
 
 Pour mettre à jour Titan IPTV, téléchargez la dernière version et installez-la en conservant l’application existante.
 
+## Actualiser les playlists
+
+Au lancement, Titan IPTV ouvre la bibliothèque enregistrée sur votre appareil. **Après une mise à jour depuis la version 0.11 ou une version antérieure, appuyez une première fois sur Actualiser** pour enregistrer les catalogues Xtream complets.
+
+- **Actualiser** en haut de l’écran met à jour toutes les listes. Pour une seule liste, utilisez **Sources → Gérer → Actualiser**.
+- Pendant le téléchargement, la barre indique le volume reçu. Le pourcentage s’affiche lorsque la taille totale est connue.
+- Dans **Films** et **Séries**, sélectionnez une catégorie dans la colonne de gauche sur grand écran ou dans la rangée au-dessus des affiches. Chaque rubrique présente ses propres titres, les plus récents en premier.
+
 ## Lecture
 
 Touchez la vidéo ou appuyez sur **OK** pour afficher les commandes et passer en plein écran. **Retour** réduit la vidéo dans une fenêtre pour parcourir le catalogue sans interrompre la lecture.
