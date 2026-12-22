@@ -49,10 +49,12 @@ Touchez la vidéo ou appuyez sur **OK** pour afficher les commandes et passer en
 
 1. Connectez le smartphone Android équipé des services Google Play et le récepteur Google Cast au même réseau Wi-Fi.
 2. Sur le téléphone, lancez une chaîne, un film ou un épisode. Touchez la vidéo pour afficher les commandes, puis l’icône **Cast** en haut du lecteur.
-3. Choisissez votre appareil et confirmez avec **Diffuser**. Sélectionnez uniquement un appareil de confiance. Il reçoit le lien de lecture, qui peut contenir vos identifiants IPTV.
+3. Sélectionnez votre TV et choisissez le mode de diffusion.
+   - **Chaînes en direct** — Essayez **Via le téléphone**. Ce mode apparaît si la TV indique une adresse privée sur le réseau local. Gardez Titan IPTV ouvert sur le smartphone. La préparation du direct demande quelques secondes. Le téléphone envoie les segments vidéo à la TV par une adresse HTTP locale temporaire. Utilisez un réseau de confiance.
+   - **Films et séries** — Appuyez sur **Diffuser**. Pour une chaîne, **Cast direct** conserve le fonctionnement précédent. Dans ces deux cas, la TV reçoit le lien de lecture qui peut contenir vos identifiants. Sélectionnez uniquement un appareil de confiance.
 4. Utilisez les commandes du téléphone pour piloter la lecture. Touchez **Reprendre sur le téléphone** pour quitter la diffusion.
 
-Certains flux utilisent un format ou des paramètres d’accès que le récepteur ne prend pas en charge. Consultez les [formats compatibles avec Google Cast](https://developers.google.com/cast/docs/media).
+Le relais prend en charge les chaînes MPEG-TS et les flux HLS simples avec segments TS non protégés. Il ne convertit pas les codecs. En cas de problème, essayez une version HD en H.264 avec son AAC. Certains flux utilisent un format ou des paramètres d’accès que le récepteur ne prend pas en charge. Consultez les [formats compatibles avec Google Cast](https://developers.google.com/cast/docs/media).
 
 ## Bibliothèques
 
