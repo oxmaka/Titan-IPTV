@@ -6,7 +6,7 @@ Lecteur vidéo pour smartphones et box Android TV à partir d’Android 8. L’a
 
 1. Sur la box Android TV, ouvrez **Downloader** et saisissez le code **3321148**.
 2. Choisissez **Go**, attendez la fin du téléchargement puis sélectionnez **Installer**.
-3. Ouvrez Titan IPTV et ajoutez votre playlist M3U ou vos identifiants Xtream dans **Sources**.
+3. Dans **Sources**, ajoutez une playlist M3U, saisissez vos identifiants Xtream ou choisissez la connexion par code si votre abonnement est compatible.
 
 Le code télécharge la dernière version pour processeurs ARM 32 et 64 bits, notamment sur Xiaomi Mi Box S. Utilisez uniquement des contenus auxquels vous avez accès légalement.
 
@@ -30,6 +30,16 @@ Dès la version 0.13, Titan IPTV vérifie au démarrage si une nouvelle version 
 Si un catalogue manque ou devient illisible, Titan IPTV planifie sa restauration. **Restaurer maintenant** permet de relancer uniquement les listes concernées sans ressaisir vos accès. Le fournisseur ou le fichier d’origine doit encore être accessible.
 
 Retirer une playlist supprime sa copie de restauration. Désinstaller l’application ou effacer ses données supprime toutes les copies locales.
+
+## Connexion par code
+
+1. Dans **Sources → Connexion par code · IRON TV MAX**, saisissez le code d’activation de votre abonnement. Le code Downloader sert uniquement à télécharger l’application.
+2. Choisissez le serveur indiqué par votre fournisseur dans l’export **API Xtream Code**. Le premier des deux serveurs est sélectionné par défaut.
+3. Appuyez sur **Continuer**, vérifiez l’adresse complète puis choisissez **Se connecter**. Si vous avez déjà importé cette playlist, Titan propose de l’actualiser.
+
+Le fournisseur reçoit le code et l’identifiant d’installation de Titan pour l’activation. Les identifiants obtenus servent à vérifier l’abonnement et à importer la playlist sur le serveur choisi. **Les échanges en HTTP circulent en clair.** Utilisez un réseau de confiance. Titan ne tente pas l’autre serveur en cas de refus.
+
+**Voir mon ID Titan** affiche l’identifiant déjà enregistré sur cet appareil sans relancer l’activation. Gardez cet identifiant et votre code privés.
 
 ## Actualiser les playlists
 
