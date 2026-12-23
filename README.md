@@ -67,9 +67,23 @@ Au lancement, Titan IPTV ouvre la bibliothèque enregistrée sur votre appareil.
 
 Touchez la vidéo ou appuyez sur **OK** pour afficher les commandes et passer en plein écran. **Retour** réduit la vidéo dans une fenêtre pour parcourir le catalogue sans interrompre la lecture.
 
+## Télécommande TV
+
+Depuis la version 0.27, **↑** et **↓** ne changent plus d’épisode. Pour passer volontairement à l’épisode voisin, utilisez **Précédent** ou **Suivant** dans la barre de lecture.
+
+| Pendant la lecture | Touches |
+| --- | --- |
+| Film ou épisode | **↑** ouvre **Audio et sous-titres**. **↓** ou **OK** affiche les commandes de lecture. |
+| Barre de lecture sélectionnée | **↑** sélectionne le bouton **Audio et sous-titres**, puis **OK** ouvre le menu. |
+| Choix des pistes | **↑** et **↓** parcourent les langues puis les sous-titres. **OK** valide le choix. **Retour** ferme le menu. |
+| Chaîne en direct | **↑** ou **CH+** passe à la chaîne suivante. **↓** ou **CH−** revient à la précédente. |
+| Mini-lecteur dans Titan | Depuis la vidéo, **Retour** réduit l’image. Appuyez de nouveau sur **Retour** pour arrêter la lecture et rester dans la rubrique ouverte. La touche **Stop** arrête aussi la lecture. |
+
+Si vous avez choisi **PiP Android hors de l’application**, ouvrez les commandes de la fenêtre flottante et choisissez **Fermer**. L’accès à ces commandes dépend de l’appareil.
+
 ## Audio et sous-titres
 
-Pendant la lecture d’un film ou d’un épisode, touchez l’image ou appuyez sur **OK** pour afficher les commandes. Sélectionnez **CC** en haut de l’écran ou **Options → Audio et sous-titres**. Sur une télécommande compatible, les touches audio et sous-titres ouvrent aussi ce menu.
+Sur téléphone ou tablette, touchez l’image puis **CC**. Sur TV, appuyez sur **↑** pendant la vidéo. Vous pouvez aussi utiliser **Options → Audio et sous-titres** ou les touches audio et sous-titres si votre télécommande en dispose.
 
 - Dans **Piste audio**, choisissez la langue ou la version disponible. Les mentions *5.1*, *Stéréo*, *Commentaires* ou *Audiodescription* apparaissent si le fichier fournit ces informations.
 - Dans **Sous-titres**, choisissez une piste ou **Désactivés** pour les masquer. Sélectionnez **Fermer** pour revenir à la vidéo.
