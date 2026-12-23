@@ -14,6 +14,12 @@ Le code télécharge la dernière version pour processeurs ARM 32 et 64 bits, no
 
 À partir de Titan IPTV 0.25, l’APK ARM accepte Android 7.1 (API 25), la base de [Fire OS 6](https://developer.amazon.com/docs/fire-tv/fire-os-overview). Si la version 0.24 a affiché « Un problème est survenu lors de l’analyse du paquet », relancez le téléchargement avec **3321148**. Ouvrez le nouveau fichier **Titan-IPTV.apk**. L’ancien fichier reste incompatible.
 
+**Catalogue en attente sur Fire OS 6**
+
+Installez la version 0.26 ou une version ultérieure par-dessus Titan, sans désinstaller l’application ni effacer ses données. Ouvrez Titan. Si les rubriques restent vides et que le bouton **Restaurer maintenant** apparaît, sélectionnez-le une seule fois. Titan utilise la source conservée pour télécharger et vérifier le catalogue. Une fois les chaînes et les affiches revenues, vous pouvez quitter et rouvrir l’application.
+
+En cas d’échec, relevez uniquement le message et le repère **R1** (fichier local), **R2** (source), **R3** (contenus) ou **R4** (rubriques). Ne partagez ni code d’abonnement, ni identifiants, ni lien de playlist.
+
 Le mini-lecteur de Titan est disponible pendant la navigation. Le mode image dans l’image en dehors de Titan dépend de l’appareil. Les modèles sous Fire OS 5 ou [Vega OS](https://developer.amazon.com/apps-and-games/blogs/2026/10/port-your-tv-app-to-react-native-with-adbt) ne peuvent pas installer cet APK.
 
 ## Téléchargement direct
