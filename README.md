@@ -1,6 +1,6 @@
 # Titan IPTV
 
-Lecteur vidéo pour smartphones et box Android TV à partir d’Android 8. L’application est fournie sans chaîne, playlist ni abonnement.
+Lecteur vidéo pour smartphones, tablettes et box Android TV à partir d’Android 8. L’application est fournie sans chaîne, playlist ni abonnement.
 
 ## Installation avec Downloader
 
@@ -12,7 +12,7 @@ Le code télécharge la dernière version pour processeurs ARM 32 et 64 bits, no
 
 ## Téléchargement direct
 
-- [Titan IPTV pour smartphone et box ARM](https://github.com/oxmaka/Titan-IPTV/releases/latest/download/Titan-IPTV.apk)
+- [Titan IPTV pour smartphone, tablette et box ARM](https://github.com/oxmaka/Titan-IPTV/releases/latest/download/Titan-IPTV.apk)
 - [Version universelle pour ARM, x86 et x86-64](https://github.com/oxmaka/Titan-IPTV/releases/latest/download/Titan-IPTV-universal.apk)
 
 Ouvrez le fichier APK sur votre appareil Android et sélectionnez **Installer**.
@@ -79,6 +79,14 @@ Le relais prend en charge les chaînes MPEG-TS et les flux HLS simples avec segm
 
 Ouvrez **Sources → Réglages** pour choisir un thème, régler la lecture automatique ou organiser les catégories. Vous pouvez renommer, déplacer et masquer les groupes séparément dans Direct, Films et Séries. La commande **Organiser** est aussi disponible au-dessus des affiches. Pour dicter un titre, ouvrez **Rechercher → Recherche vocale** sur un appareil disposant d’un service de reconnaissance vocale.
 
+## Tablettes, catégories et saisons
+
+En paysage sur tablette, touchez une catégorie dans la colonne de gauche de **Films** ou **Séries**. Vous pouvez aussi ouvrir **Catégories ▾** au-dessus des affiches. En mode portrait, faites défiler les catégories horizontalement.
+
+Pour choisir un épisode, ouvrez la fiche de la série, appuyez sur **Saisons et épisodes ▾**, puis ouvrez **Choisir la saison ▼**. Le menu indique le nombre d’épisodes par saison. Titan retient la dernière saison sélectionnée.
+
+La grille présente les fiches des séries. Titan utilise les saisons Xtream et regroupe les épisodes M3U numérotés d’un même titre et d’une même catégorie. Les formats reconnus incluent `S01E02`, `1x02` et `Saison 1 Épisode 2`. Cette présentation s’applique au catalogue déjà enregistré.
+
 ## Reprendre un film ou une série
 
 - **Continuer à regarder** affiche jusqu’à 18 titres avec leur progression. Sélectionnez une série pour reprendre l’épisode en cours. Les ajouts des sept derniers jours portent le badge **Nouveau** quand la date est fournie.
@@ -89,11 +97,13 @@ Ouvrez **Sources → Réglages** pour choisir un thème, régler la lecture auto
 
 ## Trouver les films et séries d’une personne
 
-Ouvrez une fiche et sélectionnez un nom dans **Distribution**, **Réalisation** ou **Scénario et création** pour retrouver les autres titres de cette personne. Faites défiler les noms sur le côté au doigt ou avec la télécommande.
+1. Ouvrez la loupe et saisissez un nom, par exemple **Denzel Washington**. Vous pouvez aussi toucher un nom sur une fiche.
+2. Choisissez **Acteurs et actrices** pour limiter les résultats à la distribution. **Tous les champs** inclut aussi les titres, les groupes, la réalisation, le scénario, les genres et les années.
+3. Si votre fournisseur renseigne peu de noms, cochez **Compléter avec la filmographie Wikidata** avant de lancer la recherche, ou utilisez le même bouton dans les résultats. En cas d’homonymie, choisissez la personne dans la liste.
 
-La loupe accepte aussi un nom, même sans les accents. Laissez **Tous les champs** pour chercher dans les titres, les groupes, les noms, les genres et les années, ou choisissez un métier pour affiner les résultats.
+La recherche locale utilise le catalogue et les fiches déjà consultées. Elle accepte les noms sans accents et les prénoms et noms inversés. Une clé OMDb déjà configurée peut aussi compléter les fiches.
 
-Après une mise à jour, sélectionnez **Actualiser** une fois pour récupérer les noms fournis dans le catalogue. Certains fournisseurs donnent la distribution uniquement à l’ouverture de la fiche. Dans ce cas, la recherche s’enrichit au fil des consultations. Une clé OMDb déjà configurée peut compléter les noms manquants.
+Le complément facultatif interroge [Wikidata](https://www.wikidata.org/wiki/Wikidata:Data_access) avec le nom recherché puis l’identifiant public de la personne. Titan compare les titres français, anglais et originaux avec la bibliothèque sur votre appareil, en tenant compte du type de contenu et de l’année quand elle est connue. La playlist et les accès IPTV restent sur l’appareil pendant cette recherche. Les titres absents de Wikidata ou libellés différemment peuvent manquer.
 
 ## Chaînes et guide TV
 
