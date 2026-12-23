@@ -1,14 +1,20 @@
 # Titan IPTV
 
-Lecteur vidéo pour smartphones, tablettes et box Android TV à partir d’Android 8. L’application est fournie sans chaîne, playlist ni abonnement.
+Lecteur vidéo pour smartphones, tablettes et box Android TV à partir d’Android 7.1. L’application est fournie sans chaîne, playlist ni abonnement.
 
 ## Installation avec Downloader
 
-1. Sur la box Android TV, ouvrez **Downloader** et saisissez le code **3321148**.
+1. Sur la box Android TV ou le Fire TV Stick, ouvrez **Downloader** et saisissez le code **3321148**.
 2. Choisissez **Go**, attendez la fin du téléchargement puis sélectionnez **Installer**.
 3. Dans **Sources**, ajoutez une playlist M3U, saisissez vos identifiants Xtream ou choisissez la connexion par code si votre abonnement est compatible.
 
-Le code télécharge la dernière version pour processeurs ARM 32 et 64 bits, notamment sur Xiaomi Mi Box S. Utilisez uniquement des contenus auxquels vous avez accès légalement.
+Le code télécharge la dernière version pour processeurs ARM 32 et 64 bits, notamment sur Xiaomi Mi Box S et Fire TV Stick sous Fire OS 6 ou supérieur. Utilisez uniquement des contenus auxquels vous avez accès légalement.
+
+### Fire TV Stick
+
+À partir de Titan IPTV 0.25, l’APK ARM accepte Android 7.1 (API 25), la base de [Fire OS 6](https://developer.amazon.com/docs/fire-tv/fire-os-overview). Si la version 0.24 a affiché « Un problème est survenu lors de l’analyse du paquet », relancez le téléchargement avec **3321148**. Ouvrez le nouveau fichier **Titan-IPTV.apk**. L’ancien fichier reste incompatible.
+
+Le mini-lecteur de Titan est disponible pendant la navigation. Le mode image dans l’image en dehors de Titan dépend de l’appareil. Les modèles sous Fire OS 5 ou [Vega OS](https://developer.amazon.com/apps-and-games/blogs/2026/10/port-your-tv-app-to-react-native-with-adbt) ne peuvent pas installer cet APK.
 
 ## Téléchargement direct
 
@@ -150,4 +156,4 @@ Pour restaurer, choisissez le fichier dans le même menu. Les listes corresponda
 
 ## Bibliothèques
 
-[AndroidX Media3](https://github.com/androidx/media), [OkHttp](https://github.com/square/okhttp), [Google Cast](https://developers.google.com/cast) et [LibVLC](https://www.videolan.org/vlc/libvlc.html).
+[AndroidX Media3](https://github.com/androidx/media), [OkHttp](https://github.com/square/okhttp), [Google Cast](https://developers.google.com/cast), [Bouncy Castle](https://www.bouncycastle.org/) et [LibVLC](https://www.videolan.org/vlc/libvlc.html).
