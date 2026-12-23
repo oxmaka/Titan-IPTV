@@ -65,10 +65,14 @@ Ouvrez **Sources → Réglages** pour choisir un thème, régler la lecture auto
 - **Continuer à regarder** affiche jusqu’à 18 titres avec leur progression. Sélectionnez une série pour reprendre l’épisode en cours. Les ajouts des sept derniers jours portent le badge **Nouveau** quand la date est fournie.
 - En fin d’épisode, le suivant démarre après dix secondes. Choisissez **Annuler** ou **Lire maintenant**. Vous pouvez désactiver l’enchaînement dans les réglages. Il utilise l’ordre des épisodes Xtream, ou les numéros S01E01 des titres M3U d’un même groupe.
 - Un appui long sur un film ou un épisode permet de le marquer vu ou non vu.
-- Les fiches peuvent lancer une bande-annonce YouTube intégrée sans son si la source fournit son identifiant et que la vidéo autorise l’intégration. Désactivez les aperçus dans les réglages si vous le souhaitez. Le bouton **Bande-annonce** reste disponible.
+- Quand vous ouvrez la fiche d’un film ou d’une série, la bande-annonce YouTube démarre avec le son si la source fournit son identifiant et que la vidéo autorise l’intégration. Le volume de l’appareil reste inchangé. Si la lecture automatique est bloquée, appuyez sur **Lecture**. Désactivez les aperçus dans les réglages si vous le souhaitez. Le bouton **Bande-annonce** reste disponible.
 - Les notes identifiées comme IMDb ou TMDB sont indiquées avec leur origine. Une étoile seule indique une note du fournisseur. Pour compléter les notes IMDb, vous pouvez enregistrer une clé personnelle [OMDb](https://www.omdbapi.com/) sur l’appareil. Cette option envoie à OMDb le titre et, si elle est disponible, l’année de sortie.
 
 ## Chaînes et guide TV
+
+Quand vous changez de chaîne, le bandeau indique le titre de l’émission en cours, ses horaires et sa progression. Pour le revoir, appuyez sur **OK** ou touchez l’écran. Pendant un Cast, ces informations figurent aussi dans les commandes du téléphone.
+
+Titan consulte d’abord le guide XMLTV déjà chargé. Si l’émission est absente, Titan demande le programme de la chaîne au fournisseur Xtream, quand la playlist le permet. Si aucun horaire ne correspond, le bandeau indique **Programme non renseigné**.
 
 Dans **Direct → Guide**, importez un fichier XMLTV ou chargez le guide du fournisseur Xtream. Le guide affiche les programmes en cours et à venir sur 24 heures pour les chaînes dont les identifiants correspondent. Avancez par heure et choisissez une émission pour ouvrir sa fiche ou lancer la chaîne en direct.
 
