@@ -97,13 +97,13 @@ La grille présente les fiches des séries. Titan utilise les saisons Xtream et 
 
 ## Trouver les films et séries d’une personne
 
-1. Ouvrez la loupe et saisissez un nom, par exemple **Denzel Washington**. Vous pouvez aussi toucher un nom sur une fiche.
-2. Choisissez **Acteurs et actrices** pour limiter les résultats à la distribution. **Tous les champs** inclut aussi les titres, les groupes, la réalisation, le scénario, les genres et les années.
-3. Si votre fournisseur renseigne peu de noms, cochez **Compléter avec la filmographie Wikidata** avant de lancer la recherche, ou utilisez le même bouton dans les résultats. En cas d’homonymie, choisissez la personne dans la liste.
+Ouvrez la loupe, saisissez ou dictez un nom comme **Denzel Washington**, puis lancez la recherche. Vous pouvez aussi toucher un nom sur la fiche d’un film ou d’une série. Titan affiche d’abord les résultats du catalogue, puis ajoute automatiquement les titres retrouvés grâce à la filmographie de la personne.
 
-La recherche locale utilise le catalogue et les fiches déjà consultées. Elle accepte les noms sans accents et les prénoms et noms inversés. Une clé OMDb déjà configurée peut aussi compléter les fiches.
+Choisissez **Acteurs et actrices** pour limiter les résultats à la distribution, **Réalisation** pour les réalisateurs ou **Scénario et création** pour les auteurs. **Tous les champs** inclut aussi les titres, les groupes, les genres et les années.
 
-Le complément facultatif interroge [Wikidata](https://www.wikidata.org/wiki/Wikidata:Data_access) avec le nom recherché puis l’identifiant public de la personne. Titan compare les titres français, anglais et originaux avec la bibliothèque sur votre appareil, en tenant compte du type de contenu et de l’année quand elle est connue. La playlist et les accès IPTV restent sur l’appareil pendant cette recherche. Les titres absents de Wikidata ou libellés différemment peuvent manquer.
+Les recherches validées qui ressemblent à un nom sont envoyées à [Wikidata](https://www.wikidata.org/wiki/Wikidata:Data_access). Titan utilise ensuite l’identifiant public de la personne et compare les titres français, anglais et originaux avec votre bibliothèque sur l’appareil. La playlist et les identifiants IPTV ne sont pas transmis à Wikidata.
+
+En cas d’homonymie non résolue ou d’indisponibilité du service, les résultats locaux restent accessibles. Certains titres peuvent manquer si leur nom ou leur année diffère selon la source.
 
 ## Chaînes et guide TV
 
