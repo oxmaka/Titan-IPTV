@@ -78,13 +78,27 @@ Ouvrez **Sources → Réglages** pour choisir un thème, régler la lecture auto
 - Quand vous ouvrez la fiche d’un film ou d’une série, la bande-annonce YouTube démarre avec le son si la source fournit son identifiant et que la vidéo autorise l’intégration. Le volume de l’appareil reste inchangé. Si la lecture automatique est bloquée, appuyez sur **Lecture**. Désactivez les aperçus dans les réglages si vous le souhaitez. Le bouton **Bande-annonce** reste disponible.
 - Les notes identifiées comme IMDb ou TMDB sont indiquées avec leur origine. Une étoile seule indique une note du fournisseur. Pour compléter les notes IMDb, vous pouvez enregistrer une clé personnelle [OMDb](https://www.omdbapi.com/) sur l’appareil. Cette option envoie à OMDb le titre et, si elle est disponible, l’année de sortie.
 
+## Trouver les films et séries d’une personne
+
+Ouvrez une fiche et sélectionnez un nom dans **Distribution**, **Réalisation** ou **Scénario et création** pour retrouver les autres titres de cette personne. Faites défiler les noms sur le côté au doigt ou avec la télécommande.
+
+La loupe accepte aussi un nom, même sans les accents. Laissez **Tous les champs** pour chercher dans les titres, les groupes, les noms, les genres et les années, ou choisissez un métier pour affiner les résultats.
+
+Après une mise à jour, sélectionnez **Actualiser** une fois pour récupérer les noms fournis dans le catalogue. Certains fournisseurs donnent la distribution uniquement à l’ouverture de la fiche. Dans ce cas, la recherche s’enrichit au fil des consultations. Une clé OMDb déjà configurée peut compléter les noms manquants.
+
 ## Chaînes et guide TV
+
+Sur smartphone, balayez la vidéo en direct **vers la gauche pour la chaîne suivante**, **vers la droite pour la précédente**. Touchez brièvement l’image pour afficher ou masquer les commandes. Dans le mini-lecteur, le glissement sert toujours à déplacer la fenêtre.
+
+Titan télécharge automatiquement le guide TV en arrière-plan pour les chaînes ayant un identifiant de programme. Il utilise le guide du fournisseur Xtream ou l’adresse XMLTV indiquée par une playlist M3U distante sur le même serveur. Les identifiants Xtream sont transmis au fournisseur pour charger son guide. Sur une connexion HTTP, ils circulent en clair.
+
+Une actualisation est prévue toutes les 12 heures, selon le réseau et les restrictions d’Android. La bibliothèque s’ouvre sans attendre le téléchargement. Si celui-ci échoue, Titan garde le dernier guide valide. Pour désactiver le téléchargement, ouvrez **Sources → Réglages → Guide automatique**.
 
 Quand vous changez de chaîne, le bandeau indique le titre de l’émission en cours, ses horaires et sa progression. Pour le revoir, appuyez sur **OK** ou touchez l’écran. Pendant un Cast, ces informations figurent aussi dans les commandes du téléphone.
 
 Titan consulte d’abord le guide XMLTV déjà chargé. Si l’émission est absente, Titan demande le programme de la chaîne au fournisseur Xtream, quand la playlist le permet. Si aucun horaire ne correspond, le bandeau indique **Programme non renseigné**.
 
-Dans **Direct → Guide**, importez un fichier XMLTV ou chargez le guide du fournisseur Xtream. Le guide affiche les programmes en cours et à venir sur 24 heures pour les chaînes dont les identifiants correspondent. Avancez par heure et choisissez une émission pour ouvrir sa fiche ou lancer la chaîne en direct.
+Ouvrez **Direct → Guide** pour consulter la grille. Le bouton **Actualiser** permet aussi de charger manuellement un fichier XMLTV ou un guide Xtream. Le guide affiche les programmes en cours et à venir sur 24 heures pour les chaînes dont les identifiants correspondent. Avancez par heure et choisissez une émission pour ouvrir sa fiche ou lancer la chaîne en direct.
 
 Pendant une diffusion Google Cast, utilisez les commandes précédente et suivante pour changer de chaîne en gardant la TV sélectionnée. Le lecteur propose aussi un **Diagnostic de lecture** dans son menu. Il affiche la connexion, le lecteur actif et les incidents récents sans révéler les liens des flux.
 
@@ -102,7 +116,7 @@ Cette opération est ponctuelle. Relancez-la lorsque vous souhaitez reprendre su
 
 Dans **Sources → Réglages → Sauvegarde chiffrée**, choisissez un emplacement puis un mot de passe de dix caractères minimum. Le fichier contient les catalogues, les adresses de connexion, les favoris, la progression et les réglages de lecture et d’affichage. Conservez le mot de passe à part. Il ne peut pas être récupéré.
 
-Pour restaurer, choisissez le fichier dans le même menu. Les listes correspondantes et les réglages sauvegardés seront remplacés. Les autres playlists seront conservées. La clé OMDb et le guide XMLTV doivent être ajoutés séparément. Pour les fichiers M3U locaux, l’accès au fichier d’origine peut devoir être accordé de nouveau sur le nouvel appareil.
+Pour restaurer, choisissez le fichier dans le même menu. Les listes correspondantes et les réglages sauvegardés seront remplacés. Les autres playlists seront conservées. La clé OMDb et les fichiers XMLTV importés manuellement doivent être ajoutés séparément. Pour les fichiers M3U locaux, l’accès au fichier d’origine peut devoir être accordé de nouveau sur le nouvel appareil.
 
 ## Bibliothèques
 
