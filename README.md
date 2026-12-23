@@ -111,6 +111,17 @@ Ouvrez **Direct → Guide** pour consulter la grille. Le bouton **Actualiser** p
 
 Pendant une diffusion Google Cast, utilisez les commandes précédente et suivante pour changer de chaîne en gardant la TV sélectionnée. Le lecteur propose aussi un **Diagnostic de lecture** dans son menu. Il affiche la connexion, le lecteur actif et les incidents récents sans révéler les liens des flux.
 
+## Replay des chaînes
+
+Après la mise à jour, sélectionnez **Actualiser** une fois pour récupérer les durées de replay indiquées par votre fournisseur. À l’ouverture de **Direct**, Titan affiche en priorité **France FHD** ou **France Full HD**. Si cette catégorie est absente ou masquée, Titan cherche **France HD**, puis affiche toutes les chaînes visibles si nécessaire.
+
+1. Ouvrez **Direct → Replay**. Les chaînes de la catégorie en cours apparaissent en premier. Vous pouvez aussi maintenir **OK** sur une chaîne ou faire un appui long sur son nom, puis choisir **Replay**.
+2. Choisissez une chaîne, une date et une émission terminée. La mention **↶ 7 j** ou **↶ 14 j** indique la durée annoncée pour cette chaîne. Les émissions les plus récentes du jour apparaissent en premier.
+3. Si le guide ne donne aucun horaire pour la journée, **Choisir une heure** permet, lorsqu’il est disponible, de sélectionner une heure de début et une durée.
+4. Pendant la lecture, ouvrez **Options → Retour au direct** pour retrouver la chaîne.
+
+Le replay utilise les archives du fournisseur. La durée et les émissions disponibles varient selon la chaîne, l’abonnement et les informations fournies par Xtream ou la playlist M3U. Titan ne fait aucun enregistrement local des émissions.
+
 ## Synchroniser le téléphone et la TV
 
 Installez la même playlist sur les deux appareils et connectez-les au même réseau local de confiance. Ouvrez **Sources → Réglages → Synchroniser téléphone et TV** sur les deux.
