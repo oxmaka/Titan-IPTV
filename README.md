@@ -67,6 +67,20 @@ Au lancement, Titan IPTV ouvre la bibliothèque enregistrée sur votre appareil.
 
 Touchez la vidéo ou appuyez sur **OK** pour afficher les commandes et passer en plein écran. **Retour** réduit la vidéo dans une fenêtre pour parcourir le catalogue sans interrompre la lecture.
 
+## Recevoir une playlist avec Titan Manager
+
+À partir de la version 0.28, une TV, une box ou un téléphone Android peut recevoir une playlist depuis un navigateur sur un autre réseau. Cette option est facultative. Le gestionnaire est réservé à la personne qui détient sa clé privée.
+
+1. Sur l’appareil Android, ouvrez **Sources → Titan Manager · Recevoir une playlist → Associer cet appareil**. Le code à 10 chiffres reste valable cinq minutes.
+2. Sur le téléphone ou l’ordinateur, le gestionnaire se connecte au [panel Titan Manager](https://titan-manager.titan-manager.workers.dev/) et sélectionne **Associer une TV**. Il saisit le code et choisit un nom pour l’appareil.
+3. Vérifiez que le numéro à **6 chiffres** est identique sur les deux écrans. En cas de différence ou de demande inattendue, refusez l’association.
+4. Le gestionnaire choisit **Envoyer une playlist**, puis **Lien M3U / M3U8**, **Xtream Codes** ou **Code IRON MAX**. Vérifiez le nom et le fournisseur sur la TV avant d’accepter.
+5. Pour vérifier manuellement, ouvrez **Sources → Titan Manager → Vérifier les demandes**. Les demandes expirent après 24 h.
+
+Seules les playlists envoyées pendant cette association sont gérables à distance. Les modifications et les retraits nécessitent votre confirmation. **Dissocier cet appareil** arrête les transferts et conserve les listes présentes.
+
+Le navigateur chiffre les accès avant leur transmission à l’appareil. Le service utilise un identifiant aléatoire et conserve la dernière date de contact ainsi que l’état chiffré des playlists gérées. Les vidéos sont lues directement chez le fournisseur. Si celui-ci utilise HTTP, la connexion entre l’appareil et ce fournisseur reste en clair. Ne partagez jamais votre clé privée, vos codes ou vos liens de playlist en public.
+
 ## Télécommande TV
 
 Depuis la version 0.27, **↑** et **↓** ne changent plus d’épisode. Pour passer volontairement à l’épisode voisin, utilisez **Précédent** ou **Suivant** dans la barre de lecture.
