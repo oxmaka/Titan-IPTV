@@ -55,6 +55,15 @@ Au lancement, Titan IPTV ouvre la bibliothèque enregistrée sur votre appareil.
 
 Touchez la vidéo ou appuyez sur **OK** pour afficher les commandes et passer en plein écran. **Retour** réduit la vidéo dans une fenêtre pour parcourir le catalogue sans interrompre la lecture.
 
+## Audio et sous-titres
+
+Pendant la lecture d’un film ou d’un épisode, touchez l’image ou appuyez sur **OK** pour afficher les commandes. Sélectionnez **CC** en haut de l’écran ou **Options → Audio et sous-titres**. Sur une télécommande compatible, les touches audio et sous-titres ouvrent aussi ce menu.
+
+- Dans **Piste audio**, choisissez la langue ou la version disponible. Les mentions *5.1*, *Stéréo*, *Commentaires* ou *Audiodescription* apparaissent si le fichier fournit ces informations.
+- Dans **Sous-titres**, choisissez une piste ou **Désactivés** pour les masquer. Sélectionnez **Fermer** pour revenir à la vidéo.
+
+Le choix s’applique à la lecture en cours. Les pistes disponibles dépendent du contenu et du lecteur. En diffusion Google Cast, seules les pistes indiquées par le récepteur sont proposées. Le bouton CC ne peut pas masquer du texte déjà incrusté dans l’image.
+
 ## Diffuser depuis un smartphone avec Google Cast
 
 1. Connectez le smartphone Android équipé des services Google Play et le récepteur Google Cast au même réseau Wi-Fi.
