@@ -2,6 +2,43 @@
 
 Lecteur vidéo pour smartphones, tablettes et box Android TV à partir d’Android 7.1. L’application est fournie sans chaîne, playlist ni abonnement.
 
+## Titan IPTV 0.29 pour Android
+
+Sur l’installation existante, ouvrez **Sources → Vérifier les mises à jour** et acceptez la version 0.29. La mise à jour est aussi proposée au démarrage après vérification. Il n’est pas nécessaire de désinstaller ni de ressaisir vos accès. En cas de besoin, ouvrez l’APK correspondant à votre appareil par-dessus l’ancienne version.
+
+[APK ARM](https://github.com/oxmaka/Titan-IPTV/releases/download/v0.29/Titan-IPTV.apk) · [APK universel](https://github.com/oxmaka/Titan-IPTV/releases/download/v0.29/Titan-IPTV-universal.apk)
+
+Depuis l’accueil, ouvrez **Votre espace**. Il est également accessible dans **Sources → Réglages → Votre espace**. Sur les fiches, utilisez **Votre espace** pour ajouter un titre, suivre une série et régler son générique. Rouvrez l’application pour renouveler la sélection personnalisée.
+
+Pendant la lecture locale, ouvrez **Options** pour les sous-titres externes (lien ou fichier via le sélecteur Android) ou l’enregistrement du direct. Captures de 5, 15, 30, 60 ou 120 minutes, dans l’espace de l’application. Utilisez **Votre espace → Enregistrements** pour arrêter une capture, la lire ou la supprimer. Le Cast ne transmet pas les sous-titres externes ajoutés au lecteur.
+
+## Ce que vous pouvez essayer
+
+- **Pour vous** s’appuie sur les favoris, les lectures et la liste personnelle. La sélection privilégie les genres ou catégories que vous consultez. En l’absence d’historique, elle présente les ajouts récents. Les calculs se font sur l’appareil.
+- **À regarder plus tard** permet de conserver films et séries indépendamment des favoris.
+- **Calendrier des séries** affiche les dates de diffusion connues. Dans une fiche série, choisissez **Suivre sur TVmaze**, vérifiez le titre avant envoi et sélectionnez la bonne série. Le titre saisi puis le numéro de série TVmaze servent à interroger ce service. Aucun identifiant de playlist n’est nécessaire. Suivi limité à 12 séries.
+- **Nouveaux épisodes** regroupe les diffusions survenues depuis le dernier relevé. Une alerte s’affiche dans le lecteur à la prochaine actualisation. Actualisez le calendrier à la demande. Vous ne recevrez pas de notification système avec l’application fermée. Une diffusion annoncée ne garantit pas la disponibilité chez votre fournisseur. Données de [TVmaze](https://www.tvmaze.com/api), sous [licence CC BY-SA](https://creativecommons.org/licenses/by-sa/4.0/), dates adaptées à l’heure locale.
+- **Générique automatique** mémorise le début et la fin en secondes sur la fiche d’une série. Exemple pour un générique de 10 à 55 secondes, saisissez 10 puis 55. Ce passage sera sauté pendant la lecture locale des épisodes compatibles. Si les génériques changent de place, modifiez le repère ou désactivez-le. Le lecteur ne réalise pas d’analyse visuelle de la vidéo.
+- **Masquer les doublons** conserve la première version d’un même titre de même type et année dans le catalogue affiché. Des flux différents ou des homonymes peuvent être regroupés. **Restaurer les doublons** les réaffiche. Aucune suppression chez le fournisseur.
+- **Sous-titres externes** accepte des fichiers SRT et WebVTT UTF-8. Utilisez un lien HTTPS direct ou une recherche par titre dans votre propre catalogue JSON. Le fichier du catalogue est téléchargé et la recherche s’effectue localement. Utilisez uniquement des sources de confiance et des sous-titres que vous êtes autorisé à employer. Aucun annuaire payant ni identifiant tiers n’est intégré.
+- **Enregistrements** concerne les directs MPEG-TS accessibles en clair pour lesquels vous avez explicitement le droit d’enregistrer. Une deuxième connexion peut être utilisée. Confirmez avant la capture, gardez l’application ouverte et assurez-vous d’avoir suffisamment d’espace libre. Les flux HLS, les flux protégés et l’enregistrement programmé ne sont pas pris en charge. La lecture dépend des codecs de l’appareil.
+- **Langue** permet de choisir français, anglais ou espagnol pour la navigation et les principales commandes. Certains écrans, dialogues et diagnostics restent en français. Le lecteur ne traduit pas les contenus des fournisseurs.
+
+### Format du catalogue de sous-titres
+
+Dans **Votre espace → Catalogue de sous-titres**, indiquez l’adresse HTTPS d’un fichier suivant ce modèle. Les liens ci-dessous sont fictifs. Chaque entrée associe un titre, une langue et un lien direct vers un fichier.
+
+~~~json
+[
+  { "title": "Voyage S01E01", "lang": "fr", "url": "https://example.test/voyage-fr.vtt" },
+  { "title": "Voyage S01E01", "lang": "es", "url": "https://example.test/voyage-es.srt" }
+]
+~~~
+
+### Retour de test
+
+Indiquez le modèle, la version du système, celle de l’application et les étapes pour reproduire le problème. Ne publiez aucun mot de passe, code d’accès, URL de playlist, sauvegarde ou capture contenant ces informations.
+
 ## Installation avec Downloader
 
 1. Sur la box Android TV ou le Fire TV Stick, ouvrez **Downloader** et saisissez le code **3321148**.
